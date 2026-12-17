@@ -13,14 +13,14 @@
 
 package personalityquiz;
 
-public class PersonalityQuiz {
+public class QuizQuestion {
 
     private String question;
     private String answerA;
     private String answerB;
 
     // Creates a question
-    public PersonalityQuiz(String question, String answerA, String answerB) {
+    public QuizQuestion(String question, String answerA, String answerB) {
         this.question = question;
         this.answerA = answerA;
         this.answerB = answerB;
